@@ -12,4 +12,4 @@ The JavaScript side of ioForm aims to simplify interactions with forms on the cl
 
 ## Is that all?
 
-Yes an no. When combined with ioValidate, ioForm will handle server- and client- side validation of form data. So you can define a set of validation rules once, and have them instantly work in PHP and JavaScript.
+Yes and no. When combined with ioValidate, ioForm will handle server- and client- side validation of form data. So you can define a set of validation rules once, and have them instantly work in PHP and JavaScript.
