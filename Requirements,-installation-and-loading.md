@@ -1,12 +1,18 @@
-# Installation
+# Requirements, installation and loading
 
-## Using composer
+## Requirements
+
+ioForm has no non-standard dependencies on either the PHP or JavaScript side. It does, however, require PHP >= 5.4.
+
+## Installing ioForm...
+
+### ...using composer
 
 Simple enough, just use:
 
     composer require taeon/ioform
 
-## From source
+### ...from source
 
 Alternatively, you can [download the source code as a compressed file](https://github.com/Taeon/ioForm/releases). 
 
@@ -21,3 +27,4 @@ If you're using composer, you don't need to do anything. If you're installing fr
 For now there's no compressed version, so you'll need to include the uncompressed source:
 
     <script src="[path-to-ioform]/src/js/ioForm.js"></script>
+
