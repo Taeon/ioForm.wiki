@@ -2,7 +2,7 @@
 
 ## Requirements
 
-ioForm has no non-standard dependencies on either the PHP or JavaScript side. It does, however, require PHP >= 5.4.
+ioForm has no non-standard dependencies on either the PHP or JavaScript side. It does, however, require PHP >= 5.4. HTML5 form elements (e.g. date, number etc.) aren't supported by some older browsers such as IE9, so if that's a concern then you might need to look into finding a suitable polyfill.
 
 ## Installing ioForm...
 
