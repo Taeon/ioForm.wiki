@@ -2,7 +2,7 @@
 
 ## Why?
 
-I work with forms a lot. I don't like working with forms. So I build ioForm, to take away the pain.
+I work with forms a lot. I don't like working with forms. So I built ioForm, to take away the pain.
 
 ## What does it do?
 
