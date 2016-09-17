@@ -2,7 +2,7 @@
 
 ## Using composer
 
-There are no releases as yet, so you'll need to use
+Simple enough, just use:
 
-    composer require taeon/ioform dev-master
+    composer require taeon/ioform
 
